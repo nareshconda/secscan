@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated reports & local configs
+*.pdf
+.env
+*.bak
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# secscan reports
+Security_CVE_Audit_Report_*.pdf
